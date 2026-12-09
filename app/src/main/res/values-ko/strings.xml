@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">비선형 타이머</string>
+    <string name="sleep_off">화면 켜짐</string>
+    <string name="sleep_on">화면 꺼짐</string>
+    <string name="touch_to_stop">화면을 터치하면 정지</string>
+    <string name="end_time">종료</string>
+    <string name="preset_min">%d분</string>
+    <string name="remove_ads">광고 제거</string>
+    <string name="remove_ads_price">광고 제거 %s</string>
+    <string name="premium_title">프리미엄</string>
+    <string name="premium_benefit_ads">모든 광고 숨기기</string>
+    <string name="premium_benefit_endtime">종료 시각 표시</string>
+    <string name="premium_benefit_presets">자주 쓰는 시간 원탭</string>
+    <string name="premium_benefit_repeat">이전 시간 원탭 반복</string>
+    <string name="premium_benefit_plate">테마에 맞는 장식 바</string>
+    <string name="premium_buy">구매</string>
+    <string name="premium_buy_price">구매 %s</string>
+    <string name="premium_cancel">나중에</string>
+</resources>

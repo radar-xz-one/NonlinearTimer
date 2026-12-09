@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">非线性计时器</string>
+    <string name="sleep_off">屏幕常亮</string>
+    <string name="sleep_on">自动熄屏</string>
+    <string name="touch_to_stop">触摸屏幕停止</string>
+    <string name="end_time">结束</string>
+    <string name="preset_min">%d分</string>
+    <string name="remove_ads">去除广告</string>
+    <string name="remove_ads_price">去除广告 %s</string>
+    <string name="premium_title">高级版</string>
+    <string name="premium_benefit_ads">隐藏所有广告</string>
+    <string name="premium_benefit_endtime">显示结束时间</string>
+    <string name="premium_benefit_presets">一键设置常用时间</string>
+    <string name="premium_benefit_repeat">一键重复上次时间</string>
+    <string name="premium_benefit_plate">与主题相配的装饰栏</string>
+    <string name="premium_buy">购买</string>
+    <string name="premium_buy_price">购买 %s</string>
+    <string name="premium_cancel">稍后</string>
+</resources>

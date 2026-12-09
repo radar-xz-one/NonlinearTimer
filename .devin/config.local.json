@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Exec($A shell)",
+      "Exec(sleep)"
+    ]
+  }
+}

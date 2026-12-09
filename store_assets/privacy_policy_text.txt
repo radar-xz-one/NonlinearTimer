@@ -1,0 +1,81 @@
+プライバシーポリシー — 非線形タイマー / Privacy Policy — Nonlinear Timer
+
+最終更新日: 2026年12月9日 / Last updated: December 9, 2026
+
+
+【日本語】
+
+このプライバシーポリシーは、Android アプリ「非線形タイマー」(以下「本アプリ」)に適用されます。
+
+■ アプリ自体が収集する情報
+
+本アプリ自体は、個人情報を一切収集・保存・送信しません。タイマーの設定や購入状態はお使いの端末内にのみ保存されます。
+
+■ 広告(Google AdMob)
+
+無料版の本アプリは、Google AdMob が提供するバナー広告を表示します。AdMob は Google のプライバシーポリシーに従い、以下のデータを収集・処理する場合があります。
+
+・デバイス ID などの識別子(広告 ID など)
+・おおよその位置情報(IP アドレスから推定)
+・アプリ内の操作情報や診断情報
+
+詳しくは以下をご参照ください。
+
+・Google プライバシーポリシー: https://policies.google.com/privacy?hl=ja
+・Google のサービスを使用するサイトやアプリから収集した情報の Google による使用: https://policies.google.com/technologies/partner-sites?hl=ja
+
+パーソナライズド広告は、端末の設定(設定 → プライバシー → 広告)または https://adssettings.google.com/ で無効にできます。
+
+アプリ内アイテム「広告削除」を購入された場合、広告は表示されず、広告 SDK も動作しなくなります。
+
+■ アプリ内課金
+
+購入処理は Google Play によって行われます。開発者がお客様の支払い情報を受け取ったり保存したりすることはありません。購入データの取り扱いについては Google のプライバシーポリシーをご参照ください。
+
+■ このポリシーの変更
+
+本ポリシーは、アプリの機能変更に応じて更新されることがあります。更新はこのページに掲載します。
+
+■ お問い合わせ
+
+本ポリシーに関するご質問は、Google Play ストア掲載ページに記載の開発者メールアドレスまでお願いします。
+
+
+----------------------------------------
+
+【English】
+
+This privacy policy applies to the Android application "Nonlinear Timer" (the "App").
+
+■ Information the App itself collects
+
+The App itself does not collect, store, or transmit any personal information. Timer settings and purchase status are stored only on your device.
+
+■ Advertising (Google AdMob)
+
+The free version of the App displays banner ads provided by Google AdMob. AdMob may collect and process certain data in accordance with Google's own privacy policy, including:
+
+- Device or other IDs (such as the advertising ID)
+- Approximate location (inferred from IP address)
+- App interactions and diagnostic information
+
+For details, please refer to:
+
+- Google Privacy Policy: https://policies.google.com/privacy
+- How Google uses information from sites or apps that use its services: https://policies.google.com/technologies/partner-sites
+
+You can opt out of personalized advertising in your device settings or at https://adssettings.google.com/.
+
+Users who purchase the "Remove Ads" in-app item will no longer see ads, and the ad SDK will no longer be active.
+
+■ In-app purchases
+
+Purchases are processed by Google Play. We do not receive or store your payment information. Please refer to Google's privacy policy for how Google handles purchase data.
+
+■ Changes to this policy
+
+This policy may be updated when the App's features change. Any updates will be posted on this page.
+
+■ Contact
+
+If you have any questions about this policy, please contact the developer at the email address shown on the Google Play store listing.

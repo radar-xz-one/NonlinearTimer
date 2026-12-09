@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Nonlinear Timer</string>
+    <string name="sleep_off">Screen ON</string>
+    <string name="sleep_on">Screen OFF</string>
+    <string name="touch_to_stop">Touch screen to stop</string>
+    <string name="end_time">Ends</string>
+    <string name="preset_min">%dm</string>
+    <string name="remove_ads">Remove ads</string>
+    <string name="remove_ads_price">Remove ads %s</string>
+    <string name="premium_title">Premium</string>
+    <string name="premium_benefit_ads">Hide all ads</string>
+    <string name="premium_benefit_endtime">Show the end time</string>
+    <string name="premium_benefit_presets">One-tap common durations</string>
+    <string name="premium_benefit_repeat">Repeat the last duration with one tap</string>
+    <string name="premium_benefit_plate">A decorative bar matching each theme</string>
+    <string name="premium_buy">Buy</string>
+    <string name="premium_buy_price">Buy %s</string>
+    <string name="premium_cancel">Later</string>
+</resources>
