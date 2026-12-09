@@ -40,3 +40,15 @@ Android タイマーアプリ。Kotlin + Jetpack Compose、minSdk 26 / targetSdk
 - `InfoBar.kt`: 終了時刻・プリセット・リピートのバー(購入者のみ表示)
 - `Billing.kt`: remove_ads の買い切り課金
 - `Ads.kt`: ラージアンカーアダプティブバナー(高さ固定)
+
+## 公開・運用の我が家のやり方(過去アプリと共通)
+
+- GitHub アカウント `radar-xz-one` が `gh` CLI で認証済み
+- 各アプリは同名の GitHub リポジトリ(公開)にソースを置き、GitHub Pages を有効化する
+- プライバシーポリシーはリポジトリ直下の `privacy.html`(日英バイリンガル1ページ)に書き、
+  `https://radar-xz-one.github.io/<リポジトリ名>/privacy.html` の URL を Play Console に登録する
+  - このアプリ: https://radar-xz-one.github.io/NonlinearTimer/privacy.html
+- 鍵ファイル・署名情報・aab/apk は絶対にコミットしない(.gitignore 済み)
+- `radar-xz-one/radar-xz-one.github.io` リポジトリに app-ads.txt(pub-5419101132706357)がある
+- 連絡先メール: ecinojo@gmail.com(ポリシー内に記載)
+- 他のアプリ例: MemoDrop, CalendarMemo, dentaku-rates
