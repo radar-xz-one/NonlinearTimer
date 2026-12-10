@@ -52,7 +52,6 @@ import androidx.compose.animation.core.infiniteRepeatable
 import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.tween
 import androidx.core.view.WindowCompat
-import com.google.android.gms.ads.MobileAds
 import kotlin.math.atan2
 
 class TimerTheme(
@@ -155,7 +154,7 @@ class MainActivity : ComponentActivity() {
         if (android.os.Build.VERSION.SDK_INT >= 33 &&
             checkSelfPermission(android.Manifest.permission.POST_NOTIFICATIONS) != android.content.pm.PackageManager.PERMISSION_GRANTED
         ) requestPermissions(arrayOf(android.Manifest.permission.POST_NOTIFICATIONS), 0)
-        if (!getSharedPreferences(PREFS, MODE_PRIVATE).getBoolean(KEY_PREMIUM, false)) Thread { MobileAds.initialize(this) {} }.start()
+        if (!getSharedPreferences(PREFS, MODE_PRIVATE).getBoolean(KEY_PREMIUM, false)) requestConsent(this)
         setContent { MaterialTheme { App() } }
     }
 }
@@ -237,7 +236,7 @@ fun App() {
     if (!billing.premium) Box(
         Modifier.fillMaxWidth().background(currentTheme.bg).statusBarsPadding().height(slotH),
         contentAlignment = Alignment.Center,
-    ) { BannerAd(bannerSize) }
+    ) { if (AdsConsent.canShowAds) BannerAd(bannerSize) }
     HorizontalPager(pagerState, Modifier.fillMaxWidth().weight(1f)) { page ->
         val theme = Themes[page]
         Box(
@@ -283,6 +282,13 @@ fun App() {
                             )
                         }
                     }
+                    if (!billing.premium && AdsConsent.privacyRequired) Text(
+                        stringResource(R.string.privacy_settings),
+                        color = theme.text.copy(alpha = 0.6f), fontSize = 12.sp,
+                        modifier = Modifier.align(Alignment.CenterStart).padding(start = 16.dp).clickable {
+                            com.google.android.ump.UserMessagingPlatform.showPrivacyOptionsForm(activity) {}
+                        },
+                    )
                     if (!billing.premium && (billing.price != null || BuildConfig.DEBUG)) Text(
                         billing.price?.let { stringResource(R.string.remove_ads_price, it) } ?: stringResource(R.string.remove_ads),
                         color = theme.text.copy(alpha = 0.6f), fontSize = 12.sp,

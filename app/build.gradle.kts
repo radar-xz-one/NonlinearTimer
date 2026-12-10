@@ -61,5 +61,6 @@ dependencies {
     implementation("androidx.compose.foundation:foundation:1.7.3")
     implementation("androidx.compose.material3:material3:1.3.0")
     implementation("com.google.android.gms:play-services-ads:25.5.0")
+    implementation("com.google.android.ump:user-messaging-platform:3.2.0")
     implementation("com.android.billingclient:billing:9.1.0")
 }

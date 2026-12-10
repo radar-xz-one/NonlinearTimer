@@ -16,4 +16,5 @@
     <string name="premium_buy">구매</string>
     <string name="premium_buy_price">구매 %s</string>
     <string name="premium_cancel">나중에</string>
+    <string name="privacy_settings">개인정보 설정</string>
 </resources>

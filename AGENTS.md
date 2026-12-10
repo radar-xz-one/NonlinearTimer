@@ -25,7 +25,7 @@ Android タイマーアプリ。Kotlin + Jetpack Compose、minSdk 26 / targetSdk
 - ~~AdMob ID の差し替え~~ 完了。`app/build.gradle.kts` で debug=テスト用ID / release=本番ID(ca-app-pub-5419101132706357系)に分離済み。開発中は誤タップしても安全
 - 公開後に AdMob 側でアプリをストア掲載にリンクさせること(配信制限の解除)
 - Play Console でアプリ内商品 `remove_ads`(買い切り)を作成しないと「広告を消す」リンクに価格が出ず購入もできない
-- 配信地域に EU/英国が含まれるなら UMP 同意フォームの対応が必要
+- ~~UMP 同意フォーム~~ 実装済み(UMP SDK 3.2.0)。EEA では初回起動時に同意フォーム、ドット列にプライバシー設定リンク。AdMob 側の GDPR メッセージは公開済み。デバッグでは EEA 地理偽装+テストデバイスID登録済み
 
 ## デバッグ用の隠し機能
 
